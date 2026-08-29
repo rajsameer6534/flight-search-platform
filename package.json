@@ -1,0 +1,10 @@
+{
+  "name": "skymatrix-platform",
+  "version": "1.0.0",
+  "description": "Production-ready flight search & multi-origin comparison platform",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node start.js",
+    "test": "cd backend && npm test"
+  }
+}

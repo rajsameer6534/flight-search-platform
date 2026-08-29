@@ -1,0 +1,93 @@
+[
+  {
+    "code": "IX",
+    "name": "Air India Express",
+    "alliance": "None",
+    "isLCC": true,
+    "logo": "https://images.kiwi.com/airlines/64/IX.png"
+  },
+  {
+    "code": "AI",
+    "name": "Air India",
+    "alliance": "Star Alliance",
+    "isLCC": false,
+    "logo": "https://images.kiwi.com/airlines/64/AI.png"
+  },
+  {
+    "code": "6E",
+    "name": "IndiGo",
+    "alliance": "None",
+    "isLCC": true,
+    "logo": "https://images.kiwi.com/airlines/64/6E.png"
+  },
+  {
+    "code": "QP",
+    "name": "Akasa Air",
+    "alliance": "None",
+    "isLCC": true,
+    "logo": "https://images.kiwi.com/airlines/64/QP.png"
+  },
+  {
+    "code": "SG",
+    "name": "SpiceJet",
+    "alliance": "None",
+    "isLCC": true,
+    "logo": "https://images.kiwi.com/airlines/64/SG.png"
+  },
+  {
+    "code": "UK",
+    "name": "Vistara",
+    "alliance": "Star Alliance",
+    "isLCC": false,
+    "logo": "https://images.kiwi.com/airlines/64/UK.png"
+  },
+  {
+    "code": "EK",
+    "name": "Emirates",
+    "alliance": "None",
+    "isLCC": false,
+    "logo": "https://images.kiwi.com/airlines/64/EK.png"
+  },
+  {
+    "code": "BA",
+    "name": "British Airways",
+    "alliance": "Oneworld",
+    "isLCC": false,
+    "logo": "https://images.kiwi.com/airlines/64/BA.png"
+  },
+  {
+    "code": "SQ",
+    "name": "Singapore Airlines",
+    "alliance": "Star Alliance",
+    "isLCC": false,
+    "logo": "https://images.kiwi.com/airlines/64/SQ.png"
+  },
+  {
+    "code": "QR",
+    "name": "Qatar Airways",
+    "alliance": "Oneworld",
+    "isLCC": false,
+    "logo": "https://images.kiwi.com/airlines/64/QR.png"
+  },
+  {
+    "code": "LH",
+    "name": "Lufthansa",
+    "alliance": "Star Alliance",
+    "isLCC": false,
+    "logo": "https://images.kiwi.com/airlines/64/LH.png"
+  },
+  {
+    "code": "AF",
+    "name": "Air France",
+    "alliance": "SkyTeam",
+    "isLCC": false,
+    "logo": "https://images.kiwi.com/airlines/64/AF.png"
+  },
+  {
+    "code": "UA",
+    "name": "United Airlines",
+    "alliance": "Star Alliance",
+    "isLCC": false,
+    "logo": "https://images.kiwi.com/airlines/64/UA.png"
+  }
+]
